@@ -11,3 +11,4 @@ logs/
 *.duckdb
 warehouse/**/data/
 polaris/deployment/charts/
+polaris/deployment/charts/
