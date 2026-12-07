@@ -12,3 +12,4 @@ logs/
 warehouse/**/data/
 polaris/deployment/charts/
 polaris/deployment/charts/
+trino/deployment/charts/
